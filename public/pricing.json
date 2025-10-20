@@ -1,0 +1,65 @@
+{
+  "twilio": {
+    "monthly_base": 0,
+    "did_mrc": { "US": 1.00, "PE": 140.00 },
+    "recording_per_min": 0.0025,
+    "transcription_per_min": 0.05
+  },
+  "ultravox": {
+    "models": [
+      { "id": "uvx_standard", "name": "Ultravox Standard", "per_min": 0.05 },
+      { "id": "uvx_scale", "name": "Ultravox Scale", "per_min": 0.045 }
+    ],
+    "recording_per_min": 0.00,
+    "transcription_per_min": 0.00
+  },
+  "elevenlabs": {
+    "voices_tts": [
+      { "id": "ele_tts_std", "name": "TTS Estándar", "per_min_spoken": 0.18 },
+      { "id": "ele_tts_premium", "name": "TTS Premium", "per_min_spoken": 0.30 }
+    ],
+    "realtime_models": [
+      { "id": "ele_rt_base", "name": "RT Base", "per_min": 0.08 },
+      { "id": "ele_rt_pro", "name": "RT Pro", "per_min": 0.15 }
+    ],
+    "agents": {
+      "plans": [
+        { "id": "agents_creator", "name": "Creator", "monthly_fee": 99, "included_mins": 250, "overage_per_min": 0.15 }
+      ],
+      "llm_backends": [
+        { "id": "google_flash", "name": "Google Gemini Flash", "per_min": 0.008 },
+        { "id": "gpt4o_mini", "name": "GPT-4o Mini", "per_min": 0.012 },
+        { "id": "gpt4o", "name": "GPT-4o", "per_min": 0.025 },
+        { "id": "local_20m", "name": "Local 20M", "per_min": 0.00 }
+      ]
+    }
+  },
+  "whatsapp": {
+    "conversation_types": [
+      { "id": "marketing_us", "name": "Marketing (US)", "per_conversation": 0.0335 },
+      { "id": "marketing_latam", "name": "Marketing (LATAM)", "per_conversation": 0.0165 },
+      { "id": "utility_us", "name": "Utilidad (US)", "per_conversation": 0.0110 },
+      { "id": "utility_latam", "name": "Utilidad (LATAM)", "per_conversation": 0.0090 },
+      { "id": "authentication_us", "name": "Autenticación (US)", "per_conversation": 0.0090 },
+      { "id": "authentication_latam", "name": "Autenticación (LATAM)", "per_conversation": 0.0045 },
+      { "id": "service_us", "name": "Servicio (US)", "per_conversation": 0.0080 },
+      { "id": "service_latam", "name": "Servicio (LATAM)", "per_conversation": 0.0040 }
+    ]
+  },
+  "openai": {
+    "models": [
+      { "id": "gpt4o", "name": "GPT-4o", "per_1k_input": 0.0025, "per_1k_output": 0.01 },
+      { "id": "gpt4o_mini", "name": "GPT-4o Mini", "per_1k_input": 0.00015, "per_1k_output": 0.0006 },
+      { "id": "gpt4_turbo", "name": "GPT-4 Turbo", "per_1k_input": 0.01, "per_1k_output": 0.03 },
+      { "id": "gpt35_turbo", "name": "GPT-3.5 Turbo", "per_1k_input": 0.0005, "per_1k_output": 0.0015 }
+    ],
+    "whisper_per_min": 0.006,
+    "vision_per_image": { "low": 0.01, "high": 0.03 }
+  },
+  "anthropic": {
+    "models": [
+      { "id": "claude_sonnet_35", "name": "Claude 3.5 Sonnet", "per_1k_input": 0.003, "per_1k_output": 0.015 },
+      { "id": "claude_haiku", "name": "Claude 3 Haiku", "per_1k_input": 0.00025, "per_1k_output": 0.00125 }
+    ]
+  }
+}
